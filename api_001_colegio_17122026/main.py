@@ -18,7 +18,7 @@ def startup():
     create_db_and_tables()
 
 
-
+#HOLA Renzo Mauricio Gonzales Gonzales
 @app.get("/")
 def root():
     return {"Hello": "World Bienvenidos al curso de Programacion WEB"}
