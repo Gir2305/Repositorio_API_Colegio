@@ -82,3 +82,4 @@ class courseupdate(SQLModel):
     title: Optional[str] = None
     teacher: Optional[str] = None
     credits: Optional[int] = None
+    #hooals

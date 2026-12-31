@@ -74,4 +74,4 @@ def delete_student(student_id:int, session: Session = Depends(get_session)):
     session.delete(student)
     session.commit()
     return {"message": "Student deleted successfully"}  
-#quiero queque
+#hola
