@@ -73,7 +73,7 @@ class CourseRead(CourseBase):
     id: int
     class Config:
         orm_mode = True
-
+#justto alexssander chavarry severino 30/12/2024
 class Course(CourseBase, table=True):
     id: Optional[int] = Field(default=None, primary_key=True)
     students: List["Student"] = Relationship(back_populates="courses", link_model=Enrollment)    
