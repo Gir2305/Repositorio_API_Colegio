@@ -2,7 +2,8 @@
 # https://www.youtube.com/watch?v=-dcAxOEIYm4
 
 #https://www.youtube.com/watch?v=M9EuntHcQVo
-# conectado con github
+# yo
+
 
 from fastapi import Depends, FastAPI, HTTPException
 from sqlmodel import Session,select
