@@ -59,7 +59,7 @@ class StudentUpdate(SQLModel):
     age: Optional[int] = None
 
 #****************************************************************************************************
-
+#   Luis Alberto Mija Camargo
 class CourseBase(SQLModel):
     #id: Optional[int] = Field(default=None, primary_key=True)
     title: str
