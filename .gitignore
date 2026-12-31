@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Base de datos local (school.db)
+*.db
+*.db-journal
+*.sqlite3
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Pruebas
+.pytest_cache/
+.coverage
+
+# Editor y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
